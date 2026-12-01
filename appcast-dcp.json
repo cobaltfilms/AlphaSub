@@ -1,0 +1,7 @@
+{
+  "version": "1.6.1",
+  "build": "1.6.1",
+  "notes": "## AlphaDCP 1.6.1\n\n- **Les deux lignes d'un sous-titre ne se superposent plus.** Une ligne ajoutée dans AlphaSUB 1.8.0 ou une version antérieure, par « Modifier tous les sous-titres dans AlphaSUB », n'avait pas de position et prenait celle de la première ligne. AlphaDCP place maintenant ces lignes l'une au-dessus de l'autre : dans le DCP écrit, dans le lecteur, en sortie DeckLink et dans Exporter la vidéo. Un DCP déjà construit à partir d'un tel projet est à refaire.\n- **Dans Exporter la vidéo, un sous-titre incrusté s'éteint sur son image de sortie** au lieu de rester une image de plus.",
+  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.1/AlphaDCP-1.6.1.zip",
+  "minimumSystemVersion": "14.0"
+}
