@@ -1,7 +1,7 @@
 {
-  "version": "1.6.3",
-  "build": "1.6.3",
-  "notes": "## AlphaDCP 1.6.3\n\n- **Décalage audio à la milliseconde près.** Sortie vidéo ▸ Décalage audio ▸ Personnalisé… accepte n'importe quelle valeur pour caler le son sur l'image SDI : de −1000 à +1000 ms quand l'audio part dans le flux SDI, de 0 à 1000 ms quand c'est le son du Mac qu'il faut retarder pour rejoindre l'image SDI. Une valeur hors de la liste apparaît cochée dans le menu.",
-  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.3/AlphaDCP-1.6.3.zip",
+  "version": "1.6.4",
+  "build": "1.6.4",
+  "notes": "## AlphaDCP 1.6.4\n\n- **Remplir le cadre (sans bandes noires).** Nouvelle option dans Sortie vidéo. Par défaut, la sortie SDI montre toute l'image, avec des bandes noires quand son format diffère de celui de la sortie : un Flat (1998×1080) en 1080p est réduit à 1920×1038, avec 21 pixels de noir en haut et en bas. Avec l'option, l'image couvre toute la sortie et ce qui dépasse est rogné : le Flat passe à sa taille réelle, sans être redimensionné, moins 39 pixels de chaque côté. Les sous-titres incrustés suivent l'image.\n- Le décalage audio à la milliseconde près (1.6.3) est désormais le même code dans AlphaDCP et AlphaSUB.",
+  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.4/AlphaDCP-1.6.4.zip",
   "minimumSystemVersion": "14.0"
 }
