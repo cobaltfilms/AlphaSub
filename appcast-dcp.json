@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
-  "build": "1.6.2",
-  "notes": "## AlphaDCP 1.6.2\n\n- **Importer un MXF ne fige plus AlphaDCP.** Sur certains Mac, chaque MXF importé bloquait l'app pendant 15 secondes, puis était refusé comme trop long à lire. AlphaDCP lit maintenant la réponse de ses outils au fur et à mesure, quelle que soit sa longueur.\n- **Les notes de version ne bloquent plus l'app.** Les ouvrir (menu Aide, ou « Toutes les notes de version… » dans la fenêtre de mise à jour) figeait AlphaDCP jusqu'à ce qu'on le force à quitter.\n- **Les mises à jour arrivent par un canal public, sans identifiant.** Avant d'installer, AlphaDCP vérifie que la mise à jour est signée et notarisée par Cobalt Films, et refuse une version plus ancienne que la sienne.\n- **Les fichiers reçus sont lus avec plus de prudence.** Un XML (CPL, PKL, sous-titres, KDM) ne peut plus faire lire un fichier du disque ni saturer la mémoire. Un fichier de clés reçu n'ajoute à votre trousseau que les clés qui ont servi. Les dossiers de clés et de signature sont réservés à votre compte, et le dossier des fichiers de clés n'est plus, par défaut, un dossier synchronisé dans le cloud. Un lien `alphadcp://` dans une page web ou un e-mail ne fait plus rien ouvrir.\n- **Traductions :** les messages de mise à jour, de l'import MXF/MP4 et les repères de cadrage s'affichaient en anglais.",
-  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.2/AlphaDCP-1.6.2.zip",
+  "version": "1.6.3",
+  "build": "1.6.3",
+  "notes": "## AlphaDCP 1.6.3\n\n- **Décalage audio à la milliseconde près.** Sortie vidéo ▸ Décalage audio ▸ Personnalisé… accepte n'importe quelle valeur pour caler le son sur l'image SDI : de −1000 à +1000 ms quand l'audio part dans le flux SDI, de 0 à 1000 ms quand c'est le son du Mac qu'il faut retarder pour rejoindre l'image SDI. Une valeur hors de la liste apparaît cochée dans le menu.",
+  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.3/AlphaDCP-1.6.3.zip",
   "minimumSystemVersion": "14.0"
 }
