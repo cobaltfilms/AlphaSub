@@ -1,7 +1,7 @@
 {
-  "version": "1.6.4",
-  "build": "1.6.4",
-  "notes": "## AlphaDCP 1.6.4\n\n- **Remplir le cadre (sans bandes noires).** Nouvelle option dans Sortie vidéo. Par défaut, la sortie SDI montre toute l'image, avec des bandes noires quand son format diffère de celui de la sortie : un Flat (1998×1080) en 1080p est réduit à 1920×1038, avec 21 pixels de noir en haut et en bas. Avec l'option, l'image couvre toute la sortie et ce qui dépasse est rogné : le Flat passe à sa taille réelle, sans être redimensionné, moins 39 pixels de chaque côté. Les sous-titres incrustés suivent l'image.\n- Le décalage audio à la milliseconde près (1.6.3) est désormais le même code dans AlphaDCP et AlphaSUB.",
-  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.4/AlphaDCP-1.6.4.zip",
+  "version": "1.6.5",
+  "build": "1.6.5",
+  "notes": "## AlphaDCP 1.6.5\n\n- **Exporter une vidéo vers le NAS fonctionne à nouveau.** Sur un partage réseau, AlphaDCP lisait 0 octet libre et refusait l'export (« … and Zero KB is free ») alors que le NAS avait toute la place. L'espace libre est désormais lu correctement sur un partage réseau, et si le système ne le connaît pas, l'export n'est plus bloqué.\n\n## AlphaDCP 1.6.4 (rappel)\n\n- **Remplir le cadre (sans bandes noires).** Nouvelle option dans Sortie vidéo. Par défaut, la sortie SDI montre toute l'image, avec des bandes noires quand son format diffère de celui de la sortie : un Flat (1998×1080) en 1080p est réduit à 1920×1038, avec 21 pixels de noir en haut et en bas. Avec l'option, l'image couvre toute la sortie et ce qui dépasse est rogné : le Flat passe à sa taille réelle, sans être redimensionné, moins 39 pixels de chaque côté. Les sous-titres incrustés suivent l'image.\n- Le décalage audio à la milliseconde près (1.6.3) est désormais le même code dans AlphaDCP et AlphaSUB.",
+  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.5/AlphaDCP-1.6.5.zip",
   "minimumSystemVersion": "14.0"
 }
