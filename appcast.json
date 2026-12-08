@@ -1,7 +1,7 @@
 {
-  "version": "1.8.6",
-  "build": "1.8.6",
-  "notes": "## AlphaSUB 1.8.6\n\n- **L'EDL de l'export PNG se relinke dans DaVinci Resolve** (#88). Chaque sous-titre y est maintenant une image figée : une seule image de source, tenue sur toute la durée du sous-titre. Avant, chaque événement demandait au PNG autant de source que la durée du sous-titre, et Resolve refusait le relink. Les colonnes ne sont plus décalées quand le nom de bande fait moins de 8 caractères.\n- Lecture des fichiers plus robuste : les fichiers malformés ou piégés (sous-titres, projets, MXF, polices, XLSX) sont refusés proprement au lieu de faire planter l'app ou de l'emballer.",
-  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/v1.8.6/AlphaSub-1.8.6.zip",
+  "version": "1.8.7",
+  "build": "1.8.7",
+  "notes": "## AlphaSUB 1.8.7\n\n- **La sortie Blackmagic fonctionne à nouveau.** AlphaSUB 1.8.6 avait été compilé sans le SDK Blackmagic : les cartes DeckLink et UltraStudio n'étaient plus reconnues, même avec Desktop Video installé. La sortie SDI/HDMI revient telle qu'en 1.8.5, et l'empaquetage refuse désormais une version qui en serait privée.\n- **Le son extrait des DCP ne remplit plus le disque.** Il était gardé pour toujours, un fichier par composition. Ce qui n'a pas servi depuis deux semaines est maintenant supprimé, et le cache reste sous 15 Go (les plus anciens partent en premier). Un projet DCP retrouve son son à la lecture suivante.\n- Les fichiers temporaires laissés par un plantage ou une mise à jour (téléchargement de la mise à jour, film intermédiaire d'une incrustation) sont supprimés au lancement suivant.",
+  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/v1.8.7/AlphaSub-1.8.7.zip",
   "minimumSystemVersion": "14.0"
 }
