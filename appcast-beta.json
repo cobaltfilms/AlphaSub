@@ -1,7 +1,7 @@
 {
-  "version": "1.8.5",
-  "build": "1.8.5",
-  "notes": "## AlphaSUB 1.8.5\n\n- **Glisser un fichier sur l'écran d'accueil l'ouvre** (#86). Sous-titres, projet, vidéo ou dossier DCP : l'écran d'accueil accepte désormais ce que la fenêtre principale accepte, puis s'efface.\n- **Timecode de début de la vidéo** (#87). Sous-titre ▸ Timecode de début de la vidéo… (nouveau mode « Début vidéo » de la fenêtre Décalage) fixe le timecode de la première image quand celui inscrit dans le fichier est faux. Seule l'image bouge, aucun sous-titre n'est modifié. La valeur est mémorisée pour cette vidéo ; « Reprendre le timecode du fichier » revient à l'original.",
-  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/v1.8.5/AlphaSub-1.8.5.zip",
+  "version": "1.8.6",
+  "build": "1.8.6",
+  "notes": "## AlphaSUB 1.8.6\n\n- **L'EDL de l'export PNG se relinke dans DaVinci Resolve** (#88). Chaque sous-titre y est maintenant une image figée : une seule image de source, tenue sur toute la durée du sous-titre. Avant, chaque événement demandait au PNG autant de source que la durée du sous-titre, et Resolve refusait le relink. Les colonnes ne sont plus décalées quand le nom de bande fait moins de 8 caractères.\n- Lecture des fichiers plus robuste : les fichiers malformés ou piégés (sous-titres, projets, MXF, polices, XLSX) sont refusés proprement au lieu de faire planter l'app ou de l'emballer.",
+  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/v1.8.6/AlphaSub-1.8.6.zip",
   "minimumSystemVersion": "14.0"
 }
