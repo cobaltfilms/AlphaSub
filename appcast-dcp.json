@@ -1,7 +1,7 @@
 {
-  "version": "1.6.7",
-  "build": "1.6.7",
-  "notes": "## AlphaDCP 1.6.7\n\n- **La sortie Blackmagic fonctionne à nouveau.** AlphaDCP 1.6.6 avait été compilé sans le SDK Blackmagic : les cartes DeckLink et UltraStudio n'étaient plus reconnues, même avec Desktop Video installé. La sortie SDI/HDMI revient telle qu'en 1.6.5, et l'empaquetage refuse désormais une version qui en serait privée.\n- **Les caches ne remplissent plus le disque.** Les aperçus du son des sources liées et le son extrait des DCP étaient gardés pour toujours, jusqu'à des dizaines de Go. Ce qui n'a pas servi depuis deux semaines est maintenant supprimé, et chaque cache reste sous 15 Go (les plus anciens partent en premier). Ce qui sert reste ; ce qui est supprimé est refait à la lecture suivante, sans toucher aux projets.\n- Les fichiers temporaires laissés par un plantage ou une mise à jour (son brut ou déchiffré, téléchargement de la mise à jour, fichiers d'export intermédiaires) sont supprimés au lancement suivant.",
-  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.7/AlphaDCP-1.6.7.zip",
+  "version": "1.6.8",
+  "build": "1.6.8",
+  "notes": "## AlphaDCP 1.6.8\n\n- **Vider les caches depuis les réglages.** Réglages ▸ Général ▸ Caches montre la place prise par les aperçus du son des sources liées et le son extrait des DCP, et « Vider les caches… » les supprime après confirmation. Ce qui est en cours d'écriture est épargné ; tout est refait à la lecture suivante, sans toucher aux projets. Le nettoyage automatique de la 1.6.7 (deux semaines, 15 Go) continue de tourner au lancement.",
+  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.8/AlphaDCP-1.6.8.zip",
   "minimumSystemVersion": "14.0"
 }
