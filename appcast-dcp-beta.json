@@ -1,7 +1,7 @@
 {
-  "version": "1.6.8",
-  "build": "1.6.8",
-  "notes": "## AlphaDCP 1.6.8\n\n- **Vider les caches depuis les réglages.** Réglages ▸ Général ▸ Caches montre la place prise par les aperçus du son des sources liées et le son extrait des DCP, et « Vider les caches… » les supprime après confirmation. Ce qui est en cours d'écriture est épargné ; tout est refait à la lecture suivante, sans toucher aux projets. Le nettoyage automatique de la 1.6.7 (deux semaines, 15 Go) continue de tourner au lancement.",
-  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.8/AlphaDCP-1.6.8.zip",
+  "version": "1.6.9",
+  "build": "1.6.9",
+  "notes": "## AlphaDCP 1.6.9\n\n- **Routage audio complet.** Nouvelle fenêtre Fenêtre ▸ Routage audio : une grille avec les canaux du package en lignes et les sorties en colonnes, pour l'interface audio de ce Mac (toutes ses sorties) et pour la sortie SDI Blackmagic (2, 8 ou 16 canaux). Un clic envoie un canal sur une sortie à 0 dB, un second le retire ; clic droit pour un gain (−3 à −20 dB). Chaque sortie peut être coupée. Les changements s'entendent immédiatement, pendant la lecture.\n- **Préréglages.** Downmix stéréo, L / R seuls, Centre — dialogues, Discret (L R C LFE Ls Rs …), Discret ordre HDMI (LFE sur 3, C sur 4) et Direct sont fournis. Vos routages s'enregistrent, se renomment et s'exportent ou s'importent en fichier `.audiorouting` pour passer d'une machine à l'autre. Le routage est mémorisé pour chaque interface.\n- Le downmix stéréo n'est plus qu'un préréglage parmi d'autres. Les anciens réglages (Sortie canaux discrets, Inverser centre et LFE, Mappage des canaux…) sont remplacés par la fenêtre, et ceux que vous aviez sont repris au premier lancement.\n- Si un routage demande un canal qui n'avait pas été lu, le son est relu à la même position.\n- L'export en mode Copie MXF affiche sa progression fichier par fichier et peut être annulé.",
+  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.9/AlphaDCP-1.6.9.zip",
   "minimumSystemVersion": "14.0"
 }
