@@ -1,7 +1,7 @@
 {
-  "version": "1.6.13",
-  "build": "1.6.13",
-  "notes": "## AlphaDCP 1.6.13\n\n**Import d'assets**\n- **Les MXF exportés par DaVinci Resolve 21.2.1 s'importent à nouveau un par un.** Resolve 21.2.1 ajoute à ses fichiers une donnée que l'outil de lecture des MXF ne connaît pas ; son avertissement était pris pour un refus et chaque fichier était déclaré « pas un MXF AS-DCP ».\n\n**Assets**\n- **Suppr (⌫) retire l'asset sélectionné**, comme « Retirer d'Assets » ou « Retirer du projet » dans le menu contextuel, quel que soit le type de ligne ; un groupe de stems part en entier. Annulable. Pendant qu'on renomme un asset, Suppr efface du texte et rien d'autre.",
-  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.13/AlphaDCP-1.6.13.zip",
+  "version": "1.6.14",
+  "build": "1.6.14",
+  "notes": "## AlphaDCP 1.6.14\n\n**Son**\n- **Le son d'un DCP existant s'encode à nouveau avec une nouvelle image.** Un projet qui reprenait le MXF son d'un DCP (par exemple avec une image ProRes à encoder) s'arrêtait à l'export sur « could not be read as a WAV : not a readable RIFF/WAVE file ». Le MXF son est maintenant lu canal par canal, sans conversion, et chaque canal va dans la piste où il a été routé. Un MXF son chiffré demande toujours sa clé.",
+  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.14/AlphaDCP-1.6.14.zip",
   "minimumSystemVersion": "14.0"
 }
