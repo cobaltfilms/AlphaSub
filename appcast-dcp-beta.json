@@ -1,7 +1,7 @@
 {
-  "version": "1.6.14",
-  "build": "1.6.14",
-  "notes": "## AlphaDCP 1.6.14\n\n**Son**\n- **Le son d'un DCP existant s'encode à nouveau avec une nouvelle image.** Un projet qui reprenait le MXF son d'un DCP (par exemple avec une image ProRes à encoder) s'arrêtait à l'export sur « could not be read as a WAV : not a readable RIFF/WAVE file ». Le MXF son est maintenant lu canal par canal, sans conversion, et chaque canal va dans la piste où il a été routé. Un MXF son chiffré demande toujours sa clé.",
-  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.14/AlphaDCP-1.6.14.zip",
+  "version": "1.6.15",
+  "build": "1.6.15",
+  "notes": "## AlphaDCP 1.6.15\n\n**Gestion des clés**\n- **La fenêtre Gestion des clés s'ouvre à nouveau tout de suite.** Quand le dossier des fichiers de clés était sur un disque en ligne (Google Drive par exemple), l'app se figeait plusieurs minutes avant d'afficher la fenêtre, le temps de lire chaque .dcpdig du dossier. Les clés du trousseau sont maintenant listées tout de suite, et celles du dossier s'ajoutent dès qu'il a été lu, sans bloquer l'app.\n- **L'export du signataire demande à nouveau sa phrase secrète.** Sur macOS 27, la fenêtre « Protéger le signataire par une phrase secrète » n'affichait aucun champ et revenait en boucle avec « trop courte ». Les deux champs s'affichent de nouveau ; l'import d'un signataire est corrigé de la même façon.",
+  "url": "https://github.com/cobaltfilms/AlphaSub/releases/download/alphadcp-v1.6.15/AlphaDCP-1.6.15.zip",
   "minimumSystemVersion": "14.0"
 }
